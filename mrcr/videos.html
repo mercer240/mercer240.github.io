@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Videos — MRCR</title>
+  <meta name="description" content="Music videos and visuals from mrcr." />
+  <link rel="icon" href="assets/logo-transparent.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">MRCR</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="music.html">Music</a>
+      <a href="videos.html" class="active">Videos</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Videos</h1>
+
+    <section class="video-grid">
+      <!-- TODO: one .video block per video. On YouTube: Share → Embed, paste the
+           <iframe> here, or just replace VIDEO_ID below. -->
+      <article class="video">
+        <div class="embed embed-16x9">
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Music video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+      </article>
+
+      <article class="video">
+        <div class="placeholder-box">
+          <p>Add another video</p>
+          <small>YouTube embed</small>
+        </div>
+      </article>
+    </section>
+
+    <section class="shop-cta">
+      <p>Watch everything on the channel.</p>
+      <a href="https://youtube.com/@mrcrmrcrmrcr" target="_blank" rel="noopener" class="btn">YouTube Channel</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="year"></span> MRCR</span>
+    <span>All rights reserved</span>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
