@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — MRCR</title>
+  <meta name="description" content="Booking, press, and general inquiries for mrcr." />
+  <link rel="icon" href="assets/logo-transparent.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">MRCR</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="music.html">Music</a>
+      <a href="videos.html">Videos</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="page-title">Contact</h1>
+
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h2>General</h2>
+        <p><a href="mailto:mrcr@mrcrmusic.com">mrcr@mrcrmusic.com</a></p>
+        <h2>Management</h2>
+        <p><a href="mailto:elistamstad@gmail.com">elistamstad@gmail.com</a></p>
+        <h2>Follow</h2>
+        <nav class="socials socials-list">
+          <a href="https://instagram.com/mercer_h_" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://tiktok.com/@mercer_h_" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://youtube.com/@mrcrmrcrmrcr" target="_blank" rel="noopener">YouTube</a>
+        </nav>
+      </div>
+
+      <!-- Formspree: create a free form at formspree.io, then replace
+           YOUR_FORM_ID below. No backend needed. -->
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label>
+          Name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="year"></span> MRCR</span>
+    <span>All rights reserved</span>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
